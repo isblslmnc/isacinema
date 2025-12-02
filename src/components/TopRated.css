@@ -1,0 +1,8 @@
+.toprated_grid{
+  display: grid;  
+  gap: 20px;
+  padding: 20px;
+  justify-content: space-evenly;
+  grid-template-columns: repeat(2, 1fr);
+  color: #b0c9ed;
+}

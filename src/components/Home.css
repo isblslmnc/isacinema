@@ -1,0 +1,19 @@
+
+.home_title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #b0c9ed;
+  font-family: "Raleway", sans-serif;
+}
+
+.home_text {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #b0c9ed;
+  margin-bottom: 30px;
+  
+}
+
+
